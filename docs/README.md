@@ -58,6 +58,7 @@ physical-card acceptance; historical evidence does not qualify new CAP revisions
 - [proofs/real-card-87E5470B-nuriauth.json](proofs/real-card-87E5470B-nuriauth.json) — 2026-11-20 Feitian BioCARD 87E5470B NuriAuth OR+PIN allow and AND+PIN-only deny hardware receipt.
 - [user-verification.md](user-verification.md) — Experimental NuriAuth on-card PIN/OR/AND fingerprint policy bridge, 86 simulator checks, and Feitian 87E5470B proof limits.
 - [reader-compatibility.md](reader-compatibility.md) — Shared PC/SC ladder, error handling and observed physical reader/card runs.
+- [card-state-2026-12-12.md](card-state-2026-12-12.md) — Dated read-only snapshot of card `87E5470B` (applet inventory, keys, caps, PIN status), findings, decisions and tooling traps.
 - [feature-status.md](feature-status.md) — Per-feature status with file:line evidence, receipts and open items.
 - [real-card-key-handling.md](real-card-key-handling.md) — Separate GP/FIDO2/applet authorization and destructive identity lifecycle operations.
 - [release.md](release.md) — Build/component/hash verification, source/binary correspondence and evaluation receipt.
