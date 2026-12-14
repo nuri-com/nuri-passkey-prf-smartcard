@@ -220,6 +220,8 @@ ssh-keygen -t ecdsa-sk -w "$PWD/dist/nuri-pcsc-sk-provider.so" -f "$HOME/.ssh/id
 ssh nuri-card-host
 ```
 
+**Already enrolled on another machine?** On native Linux, restore the existing credential-handle files rather than creating a replacement credential. A manual provider build, local signature proof and no-op remote login were verified on 2026-12-14: [Linux recovery guide](docs/ssh-linux.md) · [reusable agent skill](skills/nuri-smartcard-ssh/SKILL.md).
+
 ### Pocket HSM: PKCS#11 and OpenSSL
 
 Build `pkcs11-nuri.so` and exercise OpenSSL signing plus independent verification. This example uses the **software simulator**, requires OpenSSL 3, OpenSC and Python `ecdsa`, and does not contact a card. [Hardware mode and setup](docs/hsm.md).

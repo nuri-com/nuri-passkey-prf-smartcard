@@ -6,6 +6,12 @@ flowchart LR
   T --> B[Artifact verification]
   B --> H[Separate physical-card acceptance]
 ```
+## 2026-12-14 — Native Linux SSH recovery with existing credentials
+
+- Added `docs/ssh-linux.md`: verified manual `-shared -fPIC` provider build on Omarchy/Linux, pinned Python environment, `libfido2` runtime fix, read-only card identification, NFC/contactless reader selection, existing-handle restoration, local signature verification and a no-op `publickey` SSH check.
+- Added `skills/nuri-smartcard-ssh/SKILL.md`: a sanitized, recovery-first agent workflow that preserves existing cards and credential handles and never treats enrollment as diagnosis.
+- Linked the guide from the README, SSH setup, documentation index and reader compatibility evidence. The macOS-oriented installer remains **UNVERIFIED** on Linux; other distributions, OpenSSH versions, readers and aliases remain unverified.
+
 ## 2026-11-26 — Opt-in FIDO2/WebAuthn PC/SC Security Key for any HTTPS site in Brave/Chrome
 
 - `host/webauthn_bridge.py`, `host/nuri_card_host.py`: added `fido2_create` and `fido2_get` alongside the `connect.nuri.com`-locked `webauthn_*` methods, validating clean HTTPS/localhost origins and suffix-matched non-TLD `rpId` values while redacting PINs on errors.
