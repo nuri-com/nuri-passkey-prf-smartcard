@@ -19,6 +19,8 @@ The bridge implements ECDSA security-key enrollment and signing: the Python help
 
 The installer builds a dynamic library, prepares a pinned Python environment, and replaces its managed SSH configuration block. It does **not** enroll a credential or authorize a server. Its compiler invocation uses macOS `-dynamiclib`; Linux installation with this script is **UNVERIFIED**. Sources: [scripts/install-ssh-card-host.sh:29-58](../scripts/install-ssh-card-host.sh#L29-L58), [scripts/install-ssh-card-host.sh:61-120](../scripts/install-ssh-card-host.sh#L61-L120).
 
+**Native Linux with an existing credential:** do not enroll again merely to move machines. A manual `-shared -fPIC` provider build, existing-handle restoration, local signature verification, and no-op SSH login were verified on 2026-12-14. This does not make the installer itself verified on Linux. See [Native Linux SSH with an existing Nuri credential](ssh-linux.md).
+
 Run from the repository root on your own host; use an OpenSSH build supporting `ecdsa-sk`. These are setup instructions, not a hardware acceptance receipt (**UNVERIFIED** on your setup):
 
 ```sh
