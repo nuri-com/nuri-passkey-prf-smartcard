@@ -2,7 +2,9 @@
 
 **Your Bitcoin wallet, physical passkey, Ethereum signer, OpenSSH security key, and pocket HSM — in one battery-free smartcard.**
 
-[**Explore Nuri Card →**](https://nuri-com.github.io/nuri-passkey-prf-smartcard/) · [**Get Nuri →**](https://www.nuri.com) · [**DIY Build (€9.99 blank card) →**](#diy-build-your-own-nuri-card) · [**Live Mainnet Tx →**](https://arkade.space/tx/13eba05423df9915bea4d13b1d6b488c9de7cf1ee24ac3defa24c23687b9a8a8) · [**Competitor Deep-Dive →**](docs/competitors.md)
+[**Explore Nuri Card →**](https://nuri-com.github.io/nuri-passkey-prf-smartcard/) · [**Get Nuri →**](https://www.nuri.com) · [**DIY Build (€9.99 blank card) →**](#diy-build-your-own-nuri-card) · [**Live Mainnet Tx →**](https://arkade.space/tx/13eba05423df9915bea4d13b1d6b488c9de7cf1ee24ac3defa24c23687b9a8a8) · [**Competitor Deep-Dive →**](docs/competitors.md) · [**AI Agents: `AGENTS.md` →**](AGENTS.md)
+
+> **AI Coding Agents:** Read [`AGENTS.md`](AGENTS.md) + [`docs/agent-tutorial.md`](docs/agent-tutorial.md) + [`skills/nuri-smartcard-ssh/SKILL.md`](skills/nuri-smartcard-ssh/SKILL.md). Never enroll/reset/modify the card during SSH recovery; `sk_load_resident_keys` is empty and requires the existing handle backup alongside the physical card.
 
 **Free with at least €2,000 swap volume, otherwise $19.99**
 
