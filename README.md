@@ -98,9 +98,9 @@ Only the Android balance and the AID3 speed are operator reports without receipt
 
 - Thumb OR PIN authorizes MuSig2 and ETH signing on the IDEX TrustedBio card,
   proven on the real card with the owner's thumb. Interface and limits:
-  [docs/fingerprint.md](docs/fingerprint.md). The vendor biometric API is under
-  NDA, so those applet builds live in the private org repo
-  [`nuri-com/nuri-passkey-prf-smartcard-private`](https://github.com/nuri-com/nuri-passkey-prf-smartcard-private) ([private access](docs/private-access.md)).
+  [docs/fingerprint.md](docs/fingerprint.md). IDEX's biometric API and applet
+  builds are proprietary/NDA material in the private companion repo
+  [`eminogrande/nuri-passkey-prf-smartcard-private`](https://github.com/eminogrande/nuri-passkey-prf-smartcard-private) ([private access](docs/private-access.md)).
 - Feitian BioCARD `87E5470B`: `Nuri Card Setup.app` now lists, matches and
   enrolls on-card fingerprints (12 guided touches), preserving all existing
   templates and applets. Live LIST proves two existing templates; successful
@@ -545,7 +545,7 @@ flowchart LR
 - **Direct CLI & Connect (`bin/nuricard`):** `scripts/connect-approve.mjs` + `scripts/connect-card-webauthn.py` approve `connect.nuri.com` sessions directly over PC/SC or USB-HID with native macOS PIN prompts (`host/webauthn_bridge.py`).
 - **Chrome/Brave extension + Native host:** `extension/` side-panel wallet (including on-card 2FA TOTP setup/Fill-in-Tab and per-site opt-in FIDO2 PC/SC Security Key) + `host/nuri_card_host.py` (`host/totp_commands.py`, `host/webauthn_bridge.py`) native messaging host with multi-credential selector and inline creation-time PRF.
 - **Always-on Home Cosigner & Agent tools:** `scripts/home-cosigner/`, `scripts/card-mcp-server.mjs`, `scripts/card-secrets.py`, and OpenSSH (`scripts/ssh-pcsc-sk-helper.py`).
-- **Private NDA companion:** Vendor-specific biometric SDK builds (`MuSig2-UV`, `ETH2-UV`, Feitian SDK probes) live in `nuri-com/nuri-passkey-prf-smartcard-private` ([private access](docs/private-access.md)).
+- **Private NDA companion:** Vendor-specific biometric SDK builds (`MuSig2-UV`, `ETH2-UV`, Feitian SDK probes) live in `eminogrande/nuri-passkey-prf-smartcard-private` ([private access](docs/private-access.md)).
 
 ```sh
 python3 scripts/card-readers.py   # Read-only inventory of connected readers and cards
