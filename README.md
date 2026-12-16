@@ -100,7 +100,7 @@ Only the Android balance and the AID3 speed are operator reports without receipt
   proven on the real card with the owner's thumb. Interface and limits:
   [docs/fingerprint.md](docs/fingerprint.md). The vendor biometric API is under
   NDA, so those applet builds live in the private org repo
-  [`nuri-com/nuri-card-private-smartcard`](https://github.com/nuri-com/nuri-card-private-smartcard) ([private access](docs/private-access.md)).
+  [`nuri-com/nuri-passkey-prf-smartcard-private`](https://github.com/nuri-com/nuri-passkey-prf-smartcard-private) ([private access](docs/private-access.md)).
 - Feitian BioCARD `87E5470B`: `Nuri Card Setup.app` now lists, matches and
   enrolls on-card fingerprints (12 guided touches), preserving all existing
   templates and applets. Live LIST proves two existing templates; successful
@@ -545,7 +545,7 @@ flowchart LR
 - **Direct CLI & Connect (`bin/nuricard`):** `scripts/connect-approve.mjs` + `scripts/connect-card-webauthn.py` approve `connect.nuri.com` sessions directly over PC/SC or USB-HID with native macOS PIN prompts (`host/webauthn_bridge.py`).
 - **Chrome/Brave extension + Native host:** `extension/` side-panel wallet (including on-card 2FA TOTP setup/Fill-in-Tab and per-site opt-in FIDO2 PC/SC Security Key) + `host/nuri_card_host.py` (`host/totp_commands.py`, `host/webauthn_bridge.py`) native messaging host with multi-credential selector and inline creation-time PRF.
 - **Always-on Home Cosigner & Agent tools:** `scripts/home-cosigner/`, `scripts/card-mcp-server.mjs`, `scripts/card-secrets.py`, and OpenSSH (`scripts/ssh-pcsc-sk-helper.py`).
-- **Private NDA companion:** Vendor-specific biometric SDK builds (`MuSig2-UV`, `ETH2-UV`, Feitian SDK probes) live in `nuri-com/nuri-card-private-smartcard` ([private access](docs/private-access.md)).
+- **Private NDA companion:** Vendor-specific biometric SDK builds (`MuSig2-UV`, `ETH2-UV`, Feitian SDK probes) live in `nuri-com/nuri-passkey-prf-smartcard-private` ([private access](docs/private-access.md)).
 
 ```sh
 python3 scripts/card-readers.py   # Read-only inventory of connected readers and cards
@@ -936,7 +936,7 @@ restricted UI dependency; an ordinary public clone cannot build it alone.
 
 | Item | Why it is absent | Where it lives |
 |---|---|---|
-| IDEX and FEITIAN biometric applets (`MuSig2-UV`, `ETH2-UV`), their CAPs, the enrol/verify console, and per-card logs | Vendor biometric Shareable Interface API under NDA; publishing it would redistribute the vendor SDK | Private org repo [`nuri-com/nuri-card-private-smartcard`](https://github.com/nuri-com/nuri-card-private-smartcard) (`idex/`), access on request — [fingerprint](docs/fingerprint.md), [private access](docs/private-access.md) |
+| IDEX and FEITIAN biometric applets (`MuSig2-UV`, `ETH2-UV`), their CAPs, the enrol/verify console, and per-card logs | Vendor biometric Shareable Interface API under NDA; publishing it would redistribute the vendor SDK | Private org repo [`nuri-com/nuri-passkey-prf-smartcard-private`](https://github.com/nuri-com/nuri-passkey-prf-smartcard-private) (`idex/`), access on request — [fingerprint](docs/fingerprint.md), [private access](docs/private-access.md) |
 | Attestation CA private key and personalisation-station material | It is the trust root; anyone holding it can certify an emulator | Offline operator custody, never a repository |
 | Per-card PINs, PUKs, transport keys, PRF output, recovery material | Secrets | Owner custody only; see [SECURITY.md](SECURITY.md) |
 

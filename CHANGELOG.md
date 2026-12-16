@@ -6,6 +6,11 @@ flowchart LR
   T --> B[Artifact verification]
   B --> H[Separate physical-card acceptance]
 ```
+## 2026-12-16 — Align the private NDA companion repository name
+
+- Renamed `nuri-com/nuri-card-private-smartcard` to `nuri-com/nuri-passkey-prf-smartcard-private`; the repository ID, private visibility, history, issues, and pull requests are preserved, and the old URL redirects.
+- Updated current README and documentation cross-links. Older changelog entries retain the historical repository name.
+
 ## 2026-12-14 — Native Linux SSH recovery with existing credentials
 
 - Added `docs/ssh-linux.md`: verified manual `-shared -fPIC` provider build on Omarchy/Linux, pinned Python environment, `libfido2` runtime fix, read-only card identification, NFC/contactless reader selection, existing-handle restoration, local signature verification and a no-op `publickey` SSH check.

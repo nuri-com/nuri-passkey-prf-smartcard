@@ -49,7 +49,7 @@ Each row qualifies only the tested sample card, not arbitrary future batches or
 supplier substitutions. ETH1 1.4 failed on NXP card `57274221` with `6F00`
 until ETH1 1.5 set the secp256k1 cofactor (`1`). Vendor biometric SDKs (IDEX and
 Feitian) remain in the private org repository
-[`nuri-com/nuri-card-private-smartcard`](https://github.com/nuri-com/nuri-card-private-smartcard)
+[`nuri-com/nuri-passkey-prf-smartcard-private`](https://github.com/nuri-com/nuri-passkey-prf-smartcard-private)
 ([private access](private-access.md)).
 
 Use [reader compatibility](reader-compatibility.md), [acceptance](acceptance.md),

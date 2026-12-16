@@ -20,7 +20,7 @@ flowchart LR
 The on-card fingerprint sensor is driven through the card vendor's biometric
 applet (`IBA` `A00000090501000101`). That API is under NDA, so the UV applets,
 the enroll script and the CAP files live in the private org repo
-[`nuri-com/nuri-card-private-smartcard`](https://github.com/nuri-com/nuri-card-private-smartcard)
+[`nuri-com/nuri-passkey-prf-smartcard-private`](https://github.com/nuri-com/nuri-passkey-prf-smartcard-private)
 (`idex/`; see [private access](private-access.md)). This page documents only our
 own interface and the live-card results. Nothing here requires the vendor
 documentation.

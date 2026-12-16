@@ -53,4 +53,4 @@ authorization mechanism. The vendor demo's unauthenticated enrollment/deletion
 also remains installed at the owner's no-delete requirement, so production-grade
 template-injection resistance is not claimed. The public tree contains the
 vendor-neutral policy and PIN-only matcher; the Feitian adapter/CAP and NDA
-material remain in `nuri-com/nuri-card-private-smartcard`.
+material remain in `nuri-com/nuri-passkey-prf-smartcard-private`.
