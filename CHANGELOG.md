@@ -6,6 +6,13 @@ flowchart LR
   T --> B[Artifact verification]
   B --> H[Separate physical-card acceptance]
 ```
+## 2026-12-17 — Firefox on Debian through a UHID bridge (UNVERIFIED)
+
+- Added `docs/firefox-uhid-bridge.md`: how to present the card to Firefox on Linux as a virtual USB HID security key using the third-party `fido2-smartcard-bridge`, with the root prerequisite script and systemd user unit in `scripts/fido2-uhid/`.
+- Observed on 2026-12-17 on Debian 13 with Firefox 153.9.0esr: the service starts, the virtual key appears, and Firefox opens it and reads `getInfo`. **No passkey was created, no PIN was entered in Firefox and no site login was performed.** Passkey registration, sign-in, credential management and the effect of deleting a resident credential remain **UNVERIFIED**.
+- Documented that `remainingDiscoverableCredentials` is free persistent memory divided by 400 bytes per key, so a card reporting 0 will answer `CTAP2_ERR_KEY_STORE_FULL` to a resident-key registration, and that non-resident credentials do not use a slot.
+- Linked the guide from the README and the documentation index. The card, its applets and its PIN state were not changed by this setup.
+
 ## 2026-12-16 — Align the private NDA companion repository name
 
 - Renamed `nuri-com/nuri-card-private-smartcard` to `nuri-com/nuri-passkey-prf-smartcard-private`; the repository ID, private visibility, history, issues, and pull requests are preserved, and the old URL redirects.
