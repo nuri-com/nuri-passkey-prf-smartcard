@@ -35,6 +35,7 @@ physical-card acceptance; historical evidence does not qualify new CAP revisions
 - [fingerprint.md](fingerprint.md) — Fingerprint OR PIN on the IDEX TrustedBio card: our VERIFY_FINGER interface, real-card results, honest limits; vendor NDA code stays private.
 - [fido2-prf-baseline.md](fido2-prf-baseline.md) — Pinned FIDO2 build inputs, patches and simulator PRF mapping.
 - [fido2-user-presence.md](fido2-user-presence.md) — UP is assumed, not a measured touch; PIN/UV and browser compatibility are separate.
+- [firefox-uhid-bridge.md](firefox-uhid-bridge.md) — **UNVERIFIED** Firefox-on-Debian setup that presents the card as a USB HID security key through a third-party UHID bridge; install, use, observed `getInfo`, capacity semantics and removal.
 - [gp-macos-troubleshooting.md](gp-macos-troubleshooting.md) — Classify GP/transport/install errors before attempting destructive changes.
 - [hardware.md](hardware.md) — Exact CPLC observations, required algorithms and unqualified batch/model limits.
 - [helper-servers-security.md](helper-servers-security.md) — Loopback-only HTTP/MCP pairing, scoped bearer files and resource/framing limits.

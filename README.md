@@ -250,6 +250,8 @@ python3 scripts/card-totp.py code
 
 Inspect the card and serve the local WebAuthn/PRF test page. Browser use requires the [native bridge](docs/chrome-extension.md); a PC/SC reader alone is not a browser transport.
 
+Firefox on Linux speaks USB HID only. A third-party UHID bridge can present the card as a virtual security key: [Firefox on Debian, UNVERIFIED](docs/firefox-uhid-bridge.md). No passkey registration was performed in that run.
+
 ```sh
 npm run card:prf:info
 npm run web:prf

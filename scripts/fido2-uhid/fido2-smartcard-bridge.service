@@ -1,0 +1,25 @@
+[Unit]
+Description=FIDO2 SmartCard Bridge (virtual USB HID security key backed by the PC/SC smartcard)
+Documentation=https://github.com/nikstur/fido2-smartcard-bridge
+After=pcscd.service
+
+[Service]
+Type=notify
+ExecStart=%h/.local/share/fido2-smartcard-bridge/.venv/bin/fido2-smartcard-bridge
+Environment=LOG_LEVEL=INFO
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=3
+
+# The bridge only needs /dev/uhid and the pcscd socket.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/.local/share/fido2-smartcard-bridge
+RestrictAddressFamilies=AF_UNIX
+LockPersonality=yes
+MemoryDenyWriteExecute=no
+
+[Install]
+WantedBy=default.target
